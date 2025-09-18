@@ -1,0 +1,27 @@
+# For Module 1: Data Collection
+requests
+beautifulsoup4
+feedparser
+python-dotenv
+newspaper3k
+lxml_html_clean # Add this new dependency
+
+# For Module 2: Data Preprocessing
+pandas
+lxml
+
+# For Module 3: Topic Modeling
+scikit-learn
+joblib
+
+# For Module 4: Insight Extraction (Modern Approach)
+textblob
+nltk
+transformers
+torch
+sentencepiece
+
+# For Module 5: Dashboard
+streamlit
+
+# We will add more libraries for other modules as we proceed

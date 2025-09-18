@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+env/
+venv/
+
+# Data
+data/00_raw/
+data/01_processed/
+data/02_analyzed/
+data/03_labeled_datasets/
+
+# Models
+module_3_topic_modeling/models/
+module_4_insight_extraction/models/
+module_6_credibility_detection/models/
+
+# IDE specific
+.idea/
+.vscode/

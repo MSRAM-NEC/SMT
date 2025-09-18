@@ -1,0 +1,34 @@
+{
+  "apis": {
+    "newsapi": {
+      "enabled": true,
+      "api_key_env": "NEWS_API_KEY",
+      "base_url": "https://newsapi.org/v2/everything"
+    },
+    "gnews": {
+      "enabled": false,
+      "api_key_env": "GNEWS_API_KEY",
+      "base_url": "https://gnews.io/api/v4/search"
+    }
+  },
+  "rss_feeds": {
+    "bbc_world": {
+      "enabled": true,
+      "url": "http://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    "reuters_world": {
+      "enabled": true,
+      "url": "http://feeds.reuters.com/Reuters/worldNews"
+    },
+    "times_of_india": {
+      "enabled": false,
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms"
+    }
+  },
+  "web_scrape_targets": {
+    "example_news_site": {
+      "enabled": false,
+      "url": "https://www.examplenews.com/politics"
+    }
+  }
+}
